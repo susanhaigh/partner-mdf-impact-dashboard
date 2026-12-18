@@ -4,6 +4,8 @@
 
 > **Demo data:** every partner, event, company, person and dollar figure on this page is fictional. The structure, wording, design and logic match the real dashboard used by Miro's partner team.
 
+**[View the live demo →](https://susanhaigh.github.io/partner-mdf-impact-dashboard/)**
+
 <!-- Add a screenshot of the demo here: drag an image into the GitHub editor, or save it as screenshot.png in the repo and use ![Dashboard screenshot](screenshot.png) -->
 
 ---
