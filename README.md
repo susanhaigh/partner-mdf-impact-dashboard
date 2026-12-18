@@ -1,6 +1,6 @@
 # Partner MDF Impact Dashboard
 
-**A self-updating dashboard that shows what partner marketing events cost and the pipeline and closed-won revenue they drive. Built by Susan Haigh while running partner marketing at Miro.**
+**A self-updating dashboard that shows what partner events cost and the pipeline and closed-won revenue they drive. Built by Susan Haigh while running the partner program at Miro.**
 
 > **Demo data:** every partner, event, company, person and dollar figure on this page is fictional. The structure, wording, design and logic match the real dashboard used by Miro's partner team.
 
